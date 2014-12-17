@@ -4,6 +4,7 @@ Here are some links:
 
 * Website: http://hackmichiana.org
 * Facebook Group: https://www.facebook.com/groups/HackMichiana/
+* People: https://github.com/HackMichiana/Organization/wiki/People
 
 
 # Current Projects
@@ -29,8 +30,6 @@ Primary Contact: Nathan Smith <nathanrandal@gmail.com>
 ### Restaurant Info
 ### Missing/Found Dogs App
 
-
-# People
 
 
 
