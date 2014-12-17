@@ -1,16 +1,18 @@
 Please add yourself and your contact info to this list if you are involved with a project so fellow civic hackers can get in touch with you.
 
-### Beth Harsch
+### Dan Neumann (Captain, Community Organizer)
 
-### Dan Neumann
+### Beth Harsch (Captain)
 
-### Nathan Smith
-    
+### Nathan Smith (Delivery Lead)
+
 * Website: http://nathanrandal.com/
 * Email: nathanrandal@gmail.com
 * GitHub: https://github.com/NathanRSmith
 * Facebook: https://www.facebook.com/nathanrandal
 * LinkedIn: www.linkedin.com/in/NathanRandalSmith
+
+### Santiago Garces (Municipal Partner)
 
 ### Sue Kesim
 
