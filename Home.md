@@ -22,6 +22,8 @@ Primary Contact: [Nathan Smith](People)
 
 ### South Bend Human Rights Commission Non-Discriminatory Housing Videos
 
+Someone was interested in creating some informational videos (and possibly a site) regarding non-discrimitroy housing rules in South Bend to inform prospective renters of their rights. It turns out that such a video already exists and although it is almost 10 years old, the information is mostly up to date.  The plan is to acquire this video with permission to use it, chop it into smaller segments, post it on YouTube and possibly create additional resources regarding this topic.
+
 Primary Contact: [Charlie Guse](People)
 
 
@@ -32,17 +34,19 @@ Primary Contact: [Beth Harsch](People)
 
 ### Write my Law
 
-Primary Contact: [Sue Kesim](People)
+Sue has been working on this project for a while now. She has created [WriteMyLaw.com](http://www.writemylaw.com/) to provide resources on how to create legislation in their local government. She would like help identifying municipal code resources for cities, as well as other aspects of the project.
+
+* Website: http://www.writemylaw.com/
+* Primary Contact: [Sue Kesim](People)
 
 
 ### Restaurant Info
+
+There was some discussion about creating an application to provide health code violation reporting for restaurants in our area.
 
 Primary Contact: [Josh](People)
 
 
 ### Missing/Found Dogs App
 
-
-
-
-
+This project was developed as part of the National Day of Civic Hacking event in July. A prototype was created on that day, but no further progress has been made.
