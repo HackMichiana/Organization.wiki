@@ -1,4 +1,4 @@
-Welcome to the Hack Michiana wiki! Here you will find information about ongoing projects. If you have anything to add please feel free to contribute!
+Welcome to the Hack Michiana wiki! Here you will find information about ongoing projects. If you have anything to add, please feel free to contribute!
 
 Here are some links:
 
