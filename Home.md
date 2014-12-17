@@ -17,17 +17,29 @@ This project was explored at the National Day of Civic Hacking event back in Jul
 
 See the [wiki section](Adopt-a-Lot-South-Bend) for more information.
 
-Primary Contact: Nathan Smith <nathanrandal@gmail.com>
+Primary Contact: Nathan Smith
 
 
 ### South Bend Human Rights Commission Non-Discriminatory Housing Videos
 
-
+Primary Contact: Charlie Guse
 
 
 ### Coding Curriculum
+
+Primary Contact: Beth Harsch 
+
+
 ### Write my Law
+
+Primary Contact: Sue Kesim
+
+
 ### Restaurant Info
+
+Primary Contact: Josh
+
+
 ### Missing/Found Dogs App
 
 
