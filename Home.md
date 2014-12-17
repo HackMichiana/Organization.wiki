@@ -17,27 +17,27 @@ This project was explored at the National Day of Civic Hacking event back in Jul
 
 See the [wiki section](Adopt-a-Lot-South-Bend) for more information.
 
-Primary Contact: Nathan Smith
+Primary Contact: (Nathan Smith)[people]
 
 
 ### South Bend Human Rights Commission Non-Discriminatory Housing Videos
 
-Primary Contact: Charlie Guse
+Primary Contact: (Charlie Guse)[people]
 
 
 ### Coding Curriculum
 
-Primary Contact: Beth Harsch 
+Primary Contact: (Beth Harsch)[people]
 
 
 ### Write my Law
 
-Primary Contact: Sue Kesim
+Primary Contact: (Sue Kesim)[people]
 
 
 ### Restaurant Info
 
-Primary Contact: Josh
+Primary Contact: (Josh)[people]
 
 
 ### Missing/Found Dogs App
