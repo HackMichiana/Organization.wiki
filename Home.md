@@ -2,7 +2,7 @@ Welcome to the Hack Michiana wiki! Here you will find information about ongoing 
 
 # Current Projects
 
-### Adopt a Lot South Bend
+### [Adopt a Lot South Bend](Adopt-a-Lot-South-Bend)
 
 The original idea was to create a tool to organize volunteers to mow vacant & abandoned lots around the city. Other ideas for this project include expanding to elderly/needy citizens and organizing snow shoveling for needy citizens.
 
@@ -15,7 +15,6 @@ See the [wiki section](Adopt-a-Lot-South-Bend) for more information.
 ### Write my Law
 ### Restaurant Info
 ### Missing/Found Dogs App
-
 
 
 
