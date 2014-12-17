@@ -1,5 +1,11 @@
 Welcome to the Hack Michiana wiki! Here you will find information about ongoing projects. If you have anything to add please feel free to contribute!
 
+Here are some links:
+
+* Website: http://hackmichiana.org
+* Facebook Group: https://www.facebook.com/groups/HackMichiana/
+
+
 # Current Projects
 
 ### [Adopt a Lot South Bend](Adopt-a-Lot-South-Bend)
