@@ -1,8 +1,8 @@
 Please add yourself and your contact info to this list if you are involved with a project so fellow civic hackers can get in touch with you.
 
-### Dan Neumann
-
 ### Beth Harsch
+
+### Dan Neumann
 
 ### Nathan Smith
     
