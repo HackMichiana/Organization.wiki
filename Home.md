@@ -8,7 +8,7 @@ The original idea was to create a tool to organize volunteers to mow vacant & ab
 
 This project was explored at the National Day of Civic Hacking event back in July. A bit of code came out of that event and is located at https://github.com/HackMichiana/adopt-a-lot-southbend
 
-See the wiki section for more information.
+See the [wiki section](Adopt-a-Lot-South-Bend) for more information.
 
 ### South Bend Human Rights Commission Non-Discriminatory Housing Videos
 ### Coding Curriculum
