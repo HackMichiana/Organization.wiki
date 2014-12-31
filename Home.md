@@ -50,3 +50,7 @@ Primary Contact: [Josh](People)
 ### Missing/Found Dogs App
 
 This project was developed as part of the National Day of Civic Hacking event in July. A prototype was created on that day, but no further progress has been made.
+
+# Strategic Plan
+
+The [Strategic Plan for Hack Michiana] (https://docs.google.com/document/d/17rnMqhBimyxvAJobLSIwX4uHM4FyZMbqvPkWj3alB70/edit?usp=sharing) is viewable on Google Drive.
