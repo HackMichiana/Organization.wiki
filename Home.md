@@ -4,6 +4,7 @@ Here are some links:
 
 * Website: http://hackmichiana.org
 * Facebook Group: https://www.facebook.com/groups/HackMichiana/
+* Google Group (mailing list/forum): https://groups.google.com/forum/#!forum/hack-michiana
 * People: https://github.com/HackMichiana/Organization/wiki/People
 
 
@@ -50,3 +51,17 @@ Primary Contact: [Josh](People)
 ### Missing/Found Dogs App
 
 This project was developed as part of the National Day of Civic Hacking event in July. A prototype was created on that day, but no further progress has been made.
+
+# Strategic Plan
+
+The [Strategic Plan for Hack Michiana] (https://docs.google.com/document/d/17rnMqhBimyxvAJobLSIwX4uHM4FyZMbqvPkWj3alB70/edit?usp=sharing) is viewable on Google Drive.
+
+# Municipal Partner
+
+"The [City of South Bend] (http://www.ci.south-bend.in.us/) has made a concerted effort to become a more innovative and technologically creative city. Good government starts with being a smarter and more efficient operation. As a Code for America 2013 city partner, we are putting South Bend in high gear as we strive to better serve the people of our community." - Mayor Pete Buttigieg 
+
+# Community Partners
+
+* [Indiana University South Bend] (https://www.iusb.edu/)
+* [South Bend Human Rights Commission] (http://www.ci.south-bend.in.us/government/division/human-rights)
+* [Neighborhood Resources Corporation] (http://www.nrc4neighborhoods.org/)
