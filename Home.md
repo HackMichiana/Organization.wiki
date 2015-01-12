@@ -4,6 +4,7 @@ Here are some links:
 
 * Website: http://hackmichiana.org
 * Facebook Group: https://www.facebook.com/groups/HackMichiana/
+* Google Group (mailing list/forum): https://groups.google.com/forum/#!forum/hack-michiana
 * People: https://github.com/HackMichiana/Organization/wiki/People
 
 
