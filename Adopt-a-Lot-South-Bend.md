@@ -13,3 +13,59 @@ This project is an attempt to be a resource for both educating the community and
 # Proposed Features
 
 Here is a list of features that I (Nathan) can remember that have been brought up. They are listed in no particular order and my hope is that we will break viable ideas into their own sections to be refined. If anyone has an idea that is not on the list, feel free to add it.
+
+* __Legal information__
+
+  Information regarding what volunteers are legally allowed to do.
+
+
+* __Volunteer Information__
+
+  Information regarding how volunteers should care for a property.
+
+* __Vacant/Abandonded property locations__
+
+  This information is available via [data.southbendin.gov](https://data.southbendin.gov/d/d2un-9vvp?category=Code-Enforcement&view_name=South-Bend-Vacant-and-Abandoned-Properties)
+
+
+* User registration
+  * User model
+  * Credential storage (password hashing, etc)
+  * External login
+    * Facebook
+    * Google
+    * etc
+  * User profile
+  * User roles (admin vs volunteer)
+* Allow volunteer create a maintenance event for a location
+* Allow volunteer to schedule recurring events ("claim a property" for a period of time)
+* __Event Verification__
+
+  Allow users to upload before and after photos to verify that work was done.
+
+
+* __User-created content moderation__
+
+  A way to flag and remove the inappropriate content that a user will inevitably create. We may want to implement a publication approval workflow that requires content to be approved by a moderator before it goes public.
+
+
+* __Organizations__
+
+  There are many community organizations that will be interested in this project. It would be nice if we could get them involved at a higher level than normal volunteers. The idea is that organizations would be vetted and allowed to organize large volunteer events (think a church youth group service project)
+
+  * Registration
+  * Approval
+  * Members (???)
+  * Content moderation capabilities
+  * etc
+
+
+* __Automated data migration__
+
+  * The lot list will (should) change over time. We need to decide how to handle the following:
+    * Lot removal: do we keep it but mark as removed?
+    * New lot
+    * Lot info change
+
+
+* fd
