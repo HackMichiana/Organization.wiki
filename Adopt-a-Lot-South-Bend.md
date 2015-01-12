@@ -39,6 +39,8 @@ Here is a list of features that I (Nathan) can remember that have been brought u
   * User roles (admin vs volunteer)
 * Allow volunteer create a maintenance event for a location
 * Allow volunteer to schedule recurring events ("claim a property" for a period of time)
+* Email/SMS/Tweet/etc event reminders
+
 * __Event Verification__
 
   Allow users to upload before and after photos to verify that work was done.
@@ -62,10 +64,25 @@ Here is a list of features that I (Nathan) can remember that have been brought u
 
 * __Automated data migration__
 
-  * The lot list will (should) change over time. We need to decide how to handle the following:
+  The lot list will (should) change over time. We need to decide how to handle the following:
     * Lot removal: do we keep it but mark as removed?
     * New lot
     * Lot info change
 
 
-* fd
+* __Expand to needy citizens__
+
+  Allow the "little old ladies" of SB to register themselves to receive assistance. This leads to all kinds of delicate decisions. Can anyone sign up to show up at someone's house? What level of user should be allowed to see these locations? Only approved volunteers? Who approves them? What is the criteria for approval? Likewise for approving "needy" citizens. Are we partially responsible if something goes wrong with the event? Lots of things to figure out.
+
+
+* __Expand to snow removal__
+
+  When (if) we figure out policies regarding citizen-owned locations another natural service we could organize is shoveling of sidewalks and driveways.
+
+
+* __Become a resources for service providers__
+
+  Sometimes people are looking for more than occasional volunteers, we could become a resource for local lawncare, snow removal, etc service providers to find interested clients. Viceversa as well, provide a curated list of service providers and volunteer organizations that individuals can contact if they need help.
+
+
+* Expand to other kinds of maintenance
