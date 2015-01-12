@@ -17,3 +17,9 @@ Please add yourself and your contact info to this list if you are involved with 
 ### Sue Kesim
 
 ### Charlie Guse
+
+### Rob Ribeiro
+
+* Website: http://azurelogic.com/
+* GitHub: http://github.com/azurelogic
+* LinkedIn: https://www.linkedin.com/in/robribeiro
