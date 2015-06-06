@@ -27,3 +27,12 @@ National Challenge: http://hackforchange.org/challenges/two-factor-frenzy/
 > This challenge calls for a tool (e.g., website, app, game) designed to show users which sites currently offer multi-factor authentication (MFA), with information tailored to them based on their online habits.
 
 Collaborate with others to create some app/site/game/infographic/etc that teaches people about MFA, which services offer it & which are lagging behind. Even if you just have plans at the end of the day, be prepared to share your ideas. Who knows, there may be others who will want to pursue this after the event!
+
+
+## Trees in City Parks
+
+Local Challenge: https://github.com/HackMichiana/tree-hugger-server
+
+> Work on an application that will allow the crowd-sourcing of trees in our city parks. This information will help the Parks Department with the management of the City of South Bend's mature trees.
+
+This is a local project currently in progress. Help us crank out version 1.0 of the webapp & server-side components. At the end of the day we hope to put this in the "Win" column with a plan to expand features over time!
