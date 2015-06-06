@@ -10,6 +10,6 @@ Features include:
 
 OpenTreeMap tracks the completeness of an entry, allowing trees to be entered into the database without full information and have the information added at a later time.
 
-Check out these sites that are currently running on the platform 
-Tampa, FL: [http://www.tampatreemap.usf.edu/](http://www.tampatreemap.usf.edu/)
-Grand Rapids, MI: [http://treemap.urbanforestproject.com/map/](http://treemap.urbanforestproject.com/map/)
+Check out these sites that are currently running on the platform: 
+* Tampa, FL: [http://www.tampatreemap.usf.edu/](http://www.tampatreemap.usf.edu/)
+* Grand Rapids, MI: [http://treemap.urbanforestproject.com/map/](http://treemap.urbanforestproject.com/map/)
