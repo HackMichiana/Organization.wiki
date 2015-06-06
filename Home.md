@@ -7,6 +7,10 @@ Here are some links:
 * Google Group (mailing list/forum): https://groups.google.com/forum/#!forum/hack-michiana
 * People: https://github.com/HackMichiana/Organization/wiki/People
 
+Events:
+
+* [National Day of Civic Hacking 2015](National-Day-of-Civic-Hacking-2015)
+
 
 # Current Projects
 
