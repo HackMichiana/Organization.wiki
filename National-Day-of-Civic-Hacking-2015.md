@@ -1,6 +1,6 @@
 Happy National Day of Civic Hacking 2015! The official national website for today is http://hackforchange.org/ and keep up on Twitter at [#hackforchange](https://twitter.com/hashtag/hackforchange).
 
-# Projects
+# Challenges
 
 ## Introduction to OpenStreetMap
 
