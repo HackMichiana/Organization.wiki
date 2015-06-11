@@ -12,6 +12,14 @@ Please add yourself and your contact info to this list if you are involved with 
 * Facebook: https://www.facebook.com/nathanrandal
 * LinkedIn: www.linkedin.com/in/NathanRandalSmith
 
+### Victor Manske (Embedded Systems Specialist)
+
+* Email: Victor.Manske@gmail.com
+* GitHub: https://github.com/VPManske
+* LinkedIn: http://www.linkedin.com/in/victormanske
+* Facebook: https://facebook.com/victor.manske
+* Twitter: http://twitter.com/VPManske
+
 ### Santiago Garces (Municipal Partner)
 
 ### Sue Kesim
