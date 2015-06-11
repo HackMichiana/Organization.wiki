@@ -16,9 +16,9 @@ Please add yourself and your contact info to this list if you are involved with 
 
 * Email: Victor.Manske@gmail.com
 * GitHub: https://github.com/VPManske
-* LinkedIn: http://www.linkedin.com/in/victormanske
+* LinkedIn: https://www.linkedin.com/in/victormanske
 * Facebook: https://facebook.com/victor.manske
-* Twitter: http://twitter.com/VPManske
+* Twitter: https://twitter.com/VPManske
 
 ### Santiago Garces (Municipal Partner)
 
