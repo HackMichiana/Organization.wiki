@@ -69,3 +69,5 @@ The [Strategic Plan for Hack Michiana] (https://docs.google.com/document/d/17rnM
 * [Indiana University South Bend] (https://www.iusb.edu/)
 * [South Bend Human Rights Commission] (http://www.ci.south-bend.in.us/government/division/human-rights)
 * [Neighborhood Resources Corporation] (http://www.nrc4neighborhoods.org/)
+
+test
