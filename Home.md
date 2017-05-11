@@ -14,6 +14,12 @@ Events:
 
 # Current Projects
 
+### Updating the HackMichiana.org Website
+
+### Open Tree Map
+
+### Campaign Finance Digitization
+
 ### [Adopt a Lot South Bend](Adopt-a-Lot-South-Bend)
 
 The original idea was to create a tool to organize volunteers to mow vacant & abandoned lots around the city. Other ideas for this project include expanding to elderly/needy citizens and organizing snow shoveling for needy citizens.
