@@ -6,6 +6,9 @@ Please add yourself and your contact info to this list if you are involved with 
 
 ### David Carroll (Scribe)
 
+* Email: dmatthewcarroll at sign gmail
+* GitHub: https://github.com/axesilo
+
 ### Jonathan Barra
 
 ### Vince Sipocz
