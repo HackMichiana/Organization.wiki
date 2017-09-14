@@ -2,7 +2,17 @@ Please add yourself and your contact info to this list if you are involved with 
 
 ### Dan Neumann (Captain, Community Organizer)
 
-### Beth Harsch (Captain)
+### Sean Summers (Operator)
+
+### David Carroll (Scribe)
+
+### Jonathan Barra
+
+### Vince Sipocz
+
+### Jenny Vidrich
+
+### Micah Fivecoat
 
 ### Nathan Smith (Delivery Lead)
 
@@ -19,12 +29,6 @@ Please add yourself and your contact info to this list if you are involved with 
 * LinkedIn: https://www.linkedin.com/in/victormanske
 * Facebook: https://facebook.com/victor.manske
 * Twitter: https://twitter.com/VPManske
-
-### Santiago Garces (Municipal Partner)
-
-### Sue Kesim
-
-### Charlie Guse
 
 ### Rob Ribeiro
 
