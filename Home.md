@@ -14,9 +14,11 @@ Events:
 
 # Current Projects
 
-### Updating the HackMichiana.org Website
+### [Open Tree Map](https://www.opentreemap.org/)
 
-### Open Tree Map
+> OpenTreeMap is a collaborative platform for crowdsourced tree inventory, ecosystem services calculations, urban forestry analysis, and community engagement. 
+
+HM is currently in the process setting up a new installation of OpenTreeMap on our Amazon Web Services Lightsail server.  We created a Docker image with the requirements listed on https://github.com/OpenTreeMap/otm-core/wiki/Installation-Guide up through Step 2; next steps include completing the image and using it to run Open Tree Map on the AWS server.
 
 ### Campaign Finance Digitization
 
