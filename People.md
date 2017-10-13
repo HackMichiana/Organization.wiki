@@ -4,6 +4,8 @@ Please add yourself and your contact info to this list if you are involved with 
 
 ### Sean Summers (Operator)
 
+### Jennielea Vidrich (Organizer)
+
 ### David Carroll (Scribe)
 
 * Email: dmatthewcarroll at sign gmail
@@ -12,8 +14,6 @@ Please add yourself and your contact info to this list if you are involved with 
 ### Jonathan Barra
 
 ### Vince Sipocz
-
-### Jenny Vidrich
 
 ### Micah Fivecoat
 
