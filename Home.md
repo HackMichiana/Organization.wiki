@@ -20,6 +20,10 @@ Events:
 
 HM is currently in the process setting up a new installation of OpenTreeMap on our Amazon Web Services Lightsail server.  We created a Docker image with the requirements listed on https://github.com/OpenTreeMap/otm-core/wiki/Installation-Guide up through Step 2; next steps include completing the image and using it to run Open Tree Map on the AWS server.
 
+### Health Code Violations
+
+We just started a new project to create a website for looking up restaurant health code violations in the St. Joe County area.  Currently the plan is to build the website using Django.  Right now the website is merely a Django starter shell, but the group spent some time making sure everyone knew how to install Django and start a new project.
+
 ### Campaign Finance Digitization
 
 ### [Adopt a Lot South Bend](Adopt-a-Lot-South-Bend)
