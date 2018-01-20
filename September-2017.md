@@ -1,5 +1,4 @@
 # Docker Notes
-============
 
 * A Dockerfile can consist of a single line: `FROM ubuntu`
 * To build the image from a `Dockerfile` in the current directory: `docker build .`
