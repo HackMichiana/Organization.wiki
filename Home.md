@@ -4,7 +4,9 @@ Here are some links:
 
 * Website: http://hackmichiana.org
 * Facebook Group: https://www.facebook.com/groups/HackMichiana/
-* Google Group (mailing list/forum): https://groups.google.com/forum/#!forum/hack-michiana
+* Twitter: https://twitter.com/HackMichiana
+* Meetup: https://www.meetup.com/Hack-Michiana/
+* Organizational Documents: https://github.com/HackMichiana/Organization/wiki/Organizational-Documents
 * People: https://github.com/HackMichiana/Organization/wiki/People
 
 Events:
