@@ -10,11 +10,11 @@ The task for today was to get everyone up and running with Django.
 3. Make sure `python` and `pip` are on your PATH.  Mac/Linux users may have to use `python3` and `pip3`.
 4. Install `virtualenv` by entering the command `pip install virtualenv`.  For this and other commands in this section, you might need to run using `sudo`.
 5. Create a virtual environment for your Django installation:
-    i. Navigate to the folder where you want your Django virtual environment to be saved.
-    ii. Create a new virtual environment: `virtualenv hackenv`
-    iii. To activate the virtual environment, type `source hackenv/bin/activate` (on Mac/Linux) or `hackenv\Scripts\activate` (on Windows).  Your terminal prompt should change to reflect the fact that you are now in a virtualenv.  (Note: You can deactivate the virtual environment at any time by typing `deactivate`.)
-    iv. Check which packages are installed in the virtualenv by typing `pip freeze`.  There shouldn't be any listed right now.
-    v. Install Django with `pip install django`.
+    1. Navigate to the folder where you want your Django virtual environment to be saved.
+    2. Create a new virtual environment: `virtualenv hackenv`
+    3. To activate the virtual environment, type `source hackenv/bin/activate` (on Mac/Linux) or `hackenv\Scripts\activate` (on Windows).  Your terminal prompt should change to reflect the fact that you are now in a virtualenv.  (Note: You can deactivate the virtual environment at any time by typing `deactivate`.)
+    4. Check which packages are installed in the virtualenv by typing `pip freeze`.  There shouldn't be any listed right now.
+    5. Install Django with `pip install django`.
 
 
 ## Creating a New Django Project
