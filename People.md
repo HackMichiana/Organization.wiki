@@ -11,8 +11,9 @@ Please add yourself and your contact info to this list if you are involved with 
 * Email: dmatthewcarroll at sign gmail
 * GitHub: https://github.com/axesilo
 
-### Taylor Wiley
+### Taylor Wiley (Co-Organizer)
 * Email: taylor.r.wiley (at) gmail
+* Website: https://trwiley.github.io/
 * Github: https://github.com/trwiley
 * Twitter: https://twitter.com/taylor_r_wiley
 * LinkedIn: https://www.linkedin.com/in/taylor-r-wiley/
