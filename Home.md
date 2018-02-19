@@ -16,15 +16,11 @@ Events:
 
 # Current Projects
 
-### [Open Tree Map](https://www.opentreemap.org/)
+### Restaurant Sustainability
 
-> OpenTreeMap is a collaborative platform for crowdsourced tree inventory, ecosystem services calculations, urban forestry analysis, and community engagement. 
+This was an old project that was revived recently. The plan is to survey area restaurants on their sustainability habits and assign them grades based on these habits (Gold, Silver Bronze). The goal is to make restaurants more aware of how sustainable their practices are, and to inform community members about which restaurants have the most sustainable practices.
 
-HM is currently in the process setting up a new installation of OpenTreeMap on our Amazon Web Services Lightsail server.  We created a Docker image with the requirements listed on https://github.com/OpenTreeMap/otm-core/wiki/Installation-Guide up through Step 2; next steps include completing the image and using it to run Open Tree Map on the AWS server.
-
-### Health Code Violations
-
-We just started a new project to create a website for looking up restaurant health code violations in the St. Joe County area.  Currently the plan is to build the website using Django.  Right now the website is merely a Django starter shell, but the group spent some time making sure everyone knew how to install Django and start a new project.
+Primary contact: [Taylor Wiley](People) 
 
 ### Campaign Finance Digitization
 
@@ -38,19 +34,6 @@ See the [wiki section](Adopt-a-Lot-South-Bend) for more information.
 
 Primary Contact: [Nathan Smith](People)
 
-
-### South Bend Human Rights Commission Non-Discriminatory Housing Videos
-
-Someone was interested in creating some informational videos (and possibly a site) regarding non-discrimitroy housing rules in South Bend to inform prospective renters of their rights. It turns out that such a video already exists and although it is almost 10 years old, the information is mostly up to date.  The plan is to acquire this video with permission to use it, chop it into smaller segments, post it on YouTube and possibly create additional resources regarding this topic.
-
-Primary Contact: [Charlie Guse](People)
-
-
-### Coding Curriculum
-
-Primary Contact: [Beth Harsch](People)
-
-
 ### Write my Law
 
 Sue has been working on this project for a while now. She has created [WriteMyLaw.com](http://www.writemylaw.com/) to provide resources on how to create legislation in their local government. She would like help identifying municipal code resources for cities, as well as other aspects of the project.
@@ -58,21 +41,9 @@ Sue has been working on this project for a while now. She has created [WriteMyLa
 * Website: http://www.writemylaw.com/
 * Primary Contact: [Sue Kesim](People)
 
-
-### Restaurant Info
-
-There was some discussion about creating an application to provide health code violation reporting for restaurants in our area.
-
-Primary Contact: [Josh](People)
-
-
 ### Missing/Found Dogs App
 
 This project was developed as part of the National Day of Civic Hacking event in July. A prototype was created on that day, but no further progress has been made.
-
-# Strategic Plan
-
-The [Strategic Plan for Hack Michiana] (https://docs.google.com/document/d/17rnMqhBimyxvAJobLSIwX4uHM4FyZMbqvPkWj3alB70/edit?usp=sharing) is viewable on Google Drive.
 
 # Municipal Partner
 
