@@ -21,6 +21,7 @@ Events:
 This was an old project that was revived recently. The plan is to survey area restaurants on their sustainability habits and assign them grades based on these habits (Gold, Silver Bronze). The goal is to make restaurants more aware of how sustainable their practices are, and to inform community members about which restaurants have the most sustainable practices.
 
 Primary contact: [Taylor Wiley](People) 
+GitHub Repo: [https://github.com/HackMichiana/restaurant-sustainability](https://github.com/HackMichiana/restaurant-sustainability)
 
 ### Campaign Finance Digitization
 
