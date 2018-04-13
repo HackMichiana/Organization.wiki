@@ -1,5 +1,6 @@
 Here you can find minutes from our meetings and documentation.
 ## Minutes:
+* [April 2018](https://github.com/HackMichiana/Organization/wiki/April-2018)
 * [March 2018](https://github.com/HackMichiana/Organization/wiki/March-2018)
 * [Feburary 2018](https://github.com/HackMichiana/Organization/wiki/Feburary-2018)
 * [January 2018](https://github.com/HackMichiana/Organization/wiki/January-2018)
