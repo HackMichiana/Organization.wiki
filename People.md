@@ -25,22 +25,6 @@ Please add yourself and your contact info to this list if you are involved with 
 
 ### Micah Fivecoat
 
-### Nathan Smith (Delivery Lead)
-
-* Website: http://nathanrandal.com/
-* Email: nathanrandal@gmail.com
-* GitHub: https://github.com/NathanRSmith
-* Facebook: https://www.facebook.com/nathanrandal
-* LinkedIn: www.linkedin.com/in/NathanRandalSmith
-
-### Victor Manske (Embedded Systems Specialist)
-
-* Email: Victor.Manske@gmail.com
-* GitHub: https://github.com/VPManske
-* LinkedIn: https://www.linkedin.com/in/victormanske
-* Facebook: https://facebook.com/victor.manske
-* Twitter: https://twitter.com/VPManske
-
 ### Rob Ribeiro
 
 * Website: http://azurelogic.com/
