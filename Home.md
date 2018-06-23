@@ -16,6 +16,8 @@ Events:
 
 # Current Projects
 
+NOTE: We are currently looking for partners in the community to work with and to formulate new projects.
+
 ### Restaurant Sustainability
 
 This was an old project that was revived recently. The plan is to survey area restaurants on their sustainability habits and assign them grades based on these habits (Gold, Silver Bronze). The goal is to make restaurants more aware of how sustainable their practices are, and to inform community members about which restaurants have the most sustainable practices.
@@ -24,28 +26,7 @@ Primary contact: [Taylor Wiley](People)
 
 GitHub Repo: [https://github.com/HackMichiana/restaurant-sustainability](https://github.com/HackMichiana/restaurant-sustainability)
 
-### Campaign Finance Digitization
 
-### [Adopt a Lot South Bend](Adopt-a-Lot-South-Bend)
-
-The original idea was to create a tool to organize volunteers to mow vacant & abandoned lots around the city. Other ideas for this project include expanding to elderly/needy citizens and organizing snow shoveling for needy citizens.
-
-This project was explored at the National Day of Civic Hacking event back in July. A bit of code came out of that event and is located at https://github.com/HackMichiana/adopt-a-lot-southbend
-
-See the [wiki section](Adopt-a-Lot-South-Bend) for more information.
-
-Primary Contact: [Nathan Smith](People)
-
-### Write my Law
-
-Sue has been working on this project for a while now. She has created [WriteMyLaw.com](http://www.writemylaw.com/) to provide resources on how to create legislation in their local government. She would like help identifying municipal code resources for cities, as well as other aspects of the project.
-
-* Website: http://www.writemylaw.com/
-* Primary Contact: [Sue Kesim](People)
-
-### Missing/Found Dogs App
-
-This project was developed as part of the National Day of Civic Hacking event in July. A prototype was created on that day, but no further progress has been made.
 
 # Municipal Partner
 
