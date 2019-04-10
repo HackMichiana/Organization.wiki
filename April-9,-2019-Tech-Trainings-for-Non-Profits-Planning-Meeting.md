@@ -4,7 +4,7 @@
 - IUSB Library?
 - Classrooms would work too
 - IUSB has carts of chromebooks now, so we could get those if they'd be useful. Though if someone is coming to a tech workshop then they'd probably bring a laptop.
-- [Nonprofit Technology Conference](nten.org) - helps nonprofits learn about tech
+- [Nonprofit Technology Conference](http://www.nten.org) - helps nonprofits learn about tech
 - It's April 8th, so we could probably start inviting people in two weeks or so.
 - Folks who want to come, we could send them a survey about what they're interested in/what they use
 - Train the trainer-style - Is there something you use in your nonprofit that you'd like to teach others about?
