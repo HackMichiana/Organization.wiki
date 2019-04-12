@@ -1,7 +1,7 @@
 ### Nonprofit training event in early June
 - Going to be at a weekend
 - Hosted at IUSB
-- It'll probably be at the top floor of the library since orientation is going to be every weekend that month
+- It'll probably be at the top floor of the library because of orientation
 - June 8
 - Aimed at nonprofits
 - Looking for ideas for talks
