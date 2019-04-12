@@ -1,7 +1,6 @@
 ### Nonprofit training event in early June
 - Going to be at a weekend
 - Hosted at IUSB
-- Talking to a professor named Josh Wells
 - It'll probably be at the top floor of the library since orientation is going to be every weekend that month
 - June 8
 - Aimed at nonprofits
