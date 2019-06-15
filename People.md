@@ -5,7 +5,7 @@ Please add yourself and your contact info to this list if you are involved with 
 ### Taylor Wiley (Captain)
 * Email: taylor.r.wiley (at) gmail
 * [Website](https://trwiley.github.io)
-* (GitHub)[https://github.com/trwiley]
+* [GitHub](https://github.com/trwiley)
 * [LinkedIn](https://www.linkedin.com/in/taylor-r-wiley)
 
 ### Sean Summers (Co-Captain)
