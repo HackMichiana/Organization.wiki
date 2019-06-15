@@ -1,39 +1,37 @@
-Welcome to the Hack Michiana wiki! Here you will find information about ongoing projects. If you have anything to add, please feel free to contribute!
+_"The [City of South Bend](https://southbendin.gov) has made a concerted effort to become a more innovative and technologically creative city. Good government starts with being a smarter and more efficient operation. As a Code for America 2013 city partner, we are putting South Bend in high gear as we strive to better serve the people of our community." - Mayor Pete Buttigieg_
 
-Here are some links:
+* [Website](http://hackmichiana.org)
+* [Meetup](https://www.meetup.com/Hack-Michiana)
+* [Facebook group](https://www.facebook.com/groups/HackMichiana)
+* [Twitter](https://twitter.com/HackMichiana)
+* [Code for America](https://www.codeforamerica.org/about-us)
 
-* Website: http://hackmichiana.org
-* Facebook Group: https://www.facebook.com/groups/HackMichiana/
-* Twitter: https://twitter.com/HackMichiana
-* Meetup: https://www.meetup.com/Hack-Michiana/
-* Organizational Documents: https://github.com/HackMichiana/Organization/wiki/Organizational-Documents
-* People: https://github.com/HackMichiana/Organization/wiki/People
+# Contacts
+### Taylor Wiley (Captain)
+* Email: taylor.r.wiley (at) gmail
+* [Website](https://trwiley.github.io)
+* [GitHub](https://github.com/trwiley)
+* [LinkedIn](https://www.linkedin.com/in/taylor-r-wiley)
 
-Events:
+### Sean Summers (Co-Captain)
 
-* [National Day of Civic Hacking 2015](National-Day-of-Civic-Hacking-2015)
+### Vince Sipocz (Scribe)
+* [Website](http://vince94.neocities.org)
+* [GitHub](https://github.com/vince94)
+* [LinkedIn](https://www.linkedin.com/in/vincentsipocz)
 
+### Rob Ribeiro
 
-# Current Projects
+* [Website](http://azurelogic.com)
+* [GitHub](http://github.com/azurelogic)
+* [LinkedIn](https://www.linkedin.com/in/robribeiro)
 
-NOTE: We are currently looking for partners in the community to work with and to formulate new projects.
+### David Carroll
+* Email: dmatthewcarroll at gmail
+* [GitHub](https://github.com/axesilo)
 
-### Restaurant Sustainability
+### Jennielea Vidrich
 
-This was an old project that was revived recently. The plan is to survey area restaurants on their sustainability habits and assign them grades based on these habits (Gold, Silver Bronze). The goal is to make restaurants more aware of how sustainable their practices are, and to inform community members about which restaurants have the most sustainable practices.
+### Jonathan Barra
 
-Primary contact: [Taylor Wiley](People) 
-
-GitHub Repo: [https://github.com/HackMichiana/restaurant-sustainability](https://github.com/HackMichiana/restaurant-sustainability)
-
-
-
-# Municipal Partner
-
-"The [City of South Bend] (http://www.ci.south-bend.in.us/) has made a concerted effort to become a more innovative and technologically creative city. Good government starts with being a smarter and more efficient operation. As a Code for America 2013 city partner, we are putting South Bend in high gear as we strive to better serve the people of our community." - Mayor Pete Buttigieg 
-
-# Community Partners
-
-* [Indiana University South Bend] (https://www.iusb.edu/)
-* [South Bend Human Rights Commission] (http://www.ci.south-bend.in.us/government/division/human-rights)
-* [Neighborhood Resources Corporation] (http://www.nrc4neighborhoods.org/)
+### Micah Fivecoat
