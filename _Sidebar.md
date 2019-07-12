@@ -1,3 +1,4 @@
+## Meeting Minutes
 [May 2017](https://github.com/HackMichiana/Organization/wiki/May-2017)
 
 [October 2017](https://github.com/HackMichiana/Organization/wiki/October-2017)
