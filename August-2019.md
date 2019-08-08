@@ -8,7 +8,7 @@
     - Is it feasible?
     - Telling them about CfA
 
-## Project day for the SMS project
+## SMS Project Day
 - Saturday, August 24th at 10:30
 
 ## Common Council Outings
