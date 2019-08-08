@@ -24,3 +24,5 @@
 [June 2019](https://github.com/HackMichiana/Organization/wiki/June-2019)
 
 [July 2019](https://github.com/HackMichiana/Organization/wiki/July-2019)
+
+[August 2019](https://github.com/HackMichiana/Organization/wiki/August-2019)
