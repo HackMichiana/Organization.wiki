@@ -20,18 +20,18 @@ _"The [City of South Bend](https://southbendin.gov) has made a concerted effort 
 * [GitHub](https://github.com/vince94)
 * [LinkedIn](https://www.linkedin.com/in/vincentsipocz)
 
-### Rob Ribeiro
+### 
 
 * [Website](http://azurelogic.com)
 * [GitHub](http://github.com/azurelogic)
 * [LinkedIn](https://www.linkedin.com/in/robribeiro)
 
-### David Carroll
-* Email: dmatthewcarroll at gmail
+### 
+* Email: wifeofgodforever@gmail.com
 * [GitHub](https://github.com/axesilo)
 
-### Jennielea Vidrich
+### 
 
-### Jonathan Barra
+### 
 
-### Micah Fivecoat
+### 
